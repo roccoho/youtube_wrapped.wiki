@@ -1,4 +1,4 @@
-- Setup your [Google Cloud](https://console.cloud.google.com/) account if you haven't.
+- Setup your [Google Cloud](https://console.cloud.google.com/) account if you have not
 - Enable [Youtube Data API v3](https://console.cloud.google.com/marketplace/product/google/youtube.googleapis.com?q=search&referrer=search&project=youtube-347807)
 - Head to the [credentials tab](https://console.cloud.google.com/apis/credentials) and create an API key   
 [[https://user-images.githubusercontent.com/103323204/181924529-78c97551-e866-4304-8196-bf376b81dfc0.png | height=200px]] 
