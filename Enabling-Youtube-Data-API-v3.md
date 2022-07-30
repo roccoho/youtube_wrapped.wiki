@@ -5,4 +5,4 @@
   <img src="https://user-images.githubusercontent.com/103323204/181924529-78c97551-e866-4304-8196-bf376b81dfc0.png" height="200" />   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <img src="https://user-images.githubusercontent.com/103323204/181924571-d2faf325-0ee0-4cff-ac13-926e56337061.png" height="200" />           
 </p>  
-- Copy and paste the API key after uploading your watch-history.json file
+- Copy and paste the API key after uploading your "watch-history.json" file
