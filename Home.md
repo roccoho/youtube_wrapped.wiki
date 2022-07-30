@@ -1,1 +1,3 @@
-Welcome to the youtube_wrapped wiki!
+**[Youtube Wrapped](https://youtubewrap.herokuapp.com/) requires:**
+- [Youtube *watch-history.json* file from Google Takeout]()
+- [API key with YouTube Data API v3 enabled](https://github.com/roccoho/youtube_wrapped/wiki/Enabling-Youtube-Data-API-v3) 
