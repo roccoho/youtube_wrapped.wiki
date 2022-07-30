@@ -1,0 +1,5 @@
+**[Youtube Wrapped](https://youtubewrap.herokuapp.com/) requires:**
+- [Youtube *watch-history.json* file from Google Takeout]()
+- [API key with YouTube Data API v3 enabled]() 
+
+
